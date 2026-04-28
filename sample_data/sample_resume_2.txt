@@ -1,0 +1,21 @@
+Candidate ID: CAND-002
+Name: Rahul Mehta
+Email: rahul.mehta@example.com
+Phone: +91 99887 77665
+Location: Pune, India
+
+Education:
+- Bachelor of Commerce, Savitribai Phule Pune University
+
+Skills:
+- Excel, Customer Support, Documentation, Scheduling
+
+Experience:
+- 1 year of operations support experience.
+- Maintained spreadsheet trackers and prepared status reports.
+
+Projects:
+- Built an internal reporting tracker in spreadsheets.
+
+Certifications:
+- None

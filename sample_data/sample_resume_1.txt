@@ -1,0 +1,23 @@
+Candidate ID: CAND-001
+Name: Asha Raman
+Email: asha.raman@example.com
+Phone: +91 98765 43210
+Location: Chennai, India
+
+Education:
+- Bachelor of Engineering in Computer Science, Anna University
+
+Skills:
+- Python, SQL, REST APIs, Git, AWS, Docker, Django, Linux
+
+Experience:
+- 5 years of backend software engineering with Python and Django.
+- Built REST APIs and data services for internal products.
+- Worked on AWS deployments and containerized services with Docker.
+
+Projects:
+- Designed an order management API platform used by multiple internal teams.
+- Automated reporting workflows for recruiter dashboards.
+
+Certifications:
+- AWS Certified Cloud Practitioner

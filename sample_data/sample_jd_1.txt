@@ -1,0 +1,16 @@
+Job ID: JOB-BE-001
+Role: Backend Python Engineer
+
+Mandatory Skills:
+- Python
+- SQL
+- REST API
+- Git
+
+Preferred Skills:
+- AWS
+- Docker
+- Django
+
+Minimum Experience Years: 3
+Education Requirement: Bachelor's in Computer Science or related field
